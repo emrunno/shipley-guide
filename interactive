@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Shipley Business Development Process Guide</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        details { margin-bottom: 10px; border: 1px solid #ddd; padding: 10px; border-radius: 5px; }
+        summary { font-weight: bold; cursor: pointer; }
+        .phase1 { background-color: #e6f2ff; } /* Light blue */
+        .phase2 { background-color: #e6ffe6; } /* Light green */
+        .phase3 { background-color: #fffbe6; } /* Light yellow */
+        .phase4 { background-color: #ffe6e6; } /* Light pink */
+        .phase5 { background-color: #f2e6ff; } /* Light purple */
+        .gate { background-color: #f0fff0; display: none; }
+        .sub-details { margin-left: 20px; }
+        .toggle-link { color: #007bff; cursor: pointer; text-decoration: underline; margin-right: 10px; }
+        .toggle-link:hover { color: #0056b3; }
+        ul { margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Interactive Shipley Business Development Process Guide</h1>
+    <p>Click on each phase to expand/collapse details. For gates, click the <span class="toggle-link">Gate</span> link to show or hide decision points. Phases outline key activities, while gates represent decision points to proceed.</p>
+
+    <details class="phase1">
+        <summary>1. Opportunity Identification</summary>
+        <p>Identify potential opportunities in the market.</p>
+        <ul><li>Conduct market research and analysis.</li><li>Monitor RFIs, sources sought, and industry days.</li><li>Profile potential opportunities.</li></ul>
+    </details>
+
+    <div><span class="toggle-link" onclick="toggleSection('gate1')">Show Gate: Opportunity Assessment Decision</span>
+        <div id="gate1" class="gate"><h3>Gate: Opportunity Assessment Decision - Proceed to Qualification?</h3>
+            <p>Evaluate if the opportunity warrants further assessment based on initial fit with company strategy.</p>
+            <ul><li>Criteria: Alignment with core competencies, market potential, rough win probability.</li><li>Actions: Review opportunity profile; involve executives for go/no-go.</li><li>Decision Makers: Business development team, senior management.</li><li>Outcome: Approve qualification or archive opportunity.</li></ul>
+        </div>
+    </div>
+
+    <details class="phase2">
+        <summary>2. Opportunity Qualification (Assessment)</summary>
+        <p>Assess and qualify opportunities to decide whether to pursue.</p>
+        <ul><li>Evaluate alignment with company capabilities and goals.</li><li>Perform initial win probability assessment.</li><li>Secure stakeholder buy-in.</li></ul>
+    </details>
+
+    <div><span class="toggle-link" onclick="toggleSection('gate2')">Show Gate: Pursuit Decision</span>
+        <div id="gate2" class="gate"><h3>Gate: Pursuit Decision - Proceed to Capture?</h3>
+            <p>Decide whether to commit resources to capture planning based on qualification results.</p>
+            <ul><li>Criteria: High win probability (e.g., >30%), available resources, strategic fit, competitive landscape.</li><li>Actions: Present qualification report; update win strategy.</li><li>Decision Makers: Capture manager, executives, bid board.</li><li>Outcome: Approve capture plan or no-bid.</li></ul>
+        </div>
+    </div>
+
+    <details class="phase3">
+        <summary>3. Capture</summary>
+        <p>Develop a capture plan to position for the win. This phase includes pre-proposal color team reviews.</p>
+        <div class="sub-details">
+            <details><summary>Blue Team Review</summary><p>Assess the capture plan and develop a win strategy.</p><ul><li>Review key customer requirements and evaluation criteria.</li><li>Discuss the company’s approach and methods.</li></ul></details>
+            <details><summary>Black Hat Review</summary><p>Predict competitors’ solutions and strategies.</p><ul><li>Identify points of differentiation.</li><li>Frame competitive positioning.</li></ul></details>
+        </div>
+        <ul><li>Create capture project plan.</li><li>Hold capture team kickoff.</li><li>Build customer relationships and gather intelligence.</li></ul>
+    </details>
+
+    <div><span class="toggle-link" onclick="toggleSection('gate3')">Show Gate: Bid Decision</span>
+        <div id="gate3" class="gate"><h3>Gate: Bid Decision - Proceed to Proposal Development?</h3>
+            <p>Validate the bid after RFP release and confirm commitment to propose.</p>
+            <ul><li>Criteria: RFP alignment, updated win probability (>50%), resource availability, risk assessment.</li><li>Actions: Review RFP changes; finalize win themes and discriminators.</li><li>Decision Makers: Bid review board, senior leadership.</li><li>Outcome: Green light for proposal or withdraw.</li></ul>
+        </div>
+    </div>
+
+    <details class="phase4">
+        <summary>4. Proposal Development</summary>
+        <p>Plan and develop the proposal response. This phase includes key color team reviews.</p>
+        <div class="sub-details">
+            <details><summary>Pink Team Review</summary><p>Strategy brainstorming to develop storyboards, themes, and win strategy.</p><ul><li>Verify compliance and execution of win strategy.</li><li>May require multiple meetings for complex proposals.</li><li>Result in new content or graphics.</li></ul></details>
+            <details><summary>Proposal Drafting</summary><p>Gather, create, and revise content.</p><ul><li>Conduct status calls and SME interviews.</li><li>Assign sections to team members.</li></ul></details>
+            <details><summary>Green Team Review</summary><p>Review and approve pricing, comparing to non-price sections.</p><ul><li>Ensure all elements are included.</li><li>Can occur before or after Red Team.</li></ul></details>
+            <details><summary>Red Team Review</summary><p>Evaluate the proposal as if by the customer evaluation committee.</p><ul><li>Use scoring sheet based on RFP criteria.</li><li>Make improvements to content, structure, and formatting.</li><li>Include objective evaluators.</li></ul></details>
+            <details><summary>Gold Team Review</summary><p>Final review to confirm incorporation of changes from Red and Green Teams.</p><ul><li>Approve for submission or make final changes.</li><li>Secure stakeholder approval.</li></ul></details>
+        </div>
+        <ul><li>Hold proposal kickoff meeting.</li><li>Manage proposal schedule and resources.</li></ul>
+    </details>
+
+    <div><span class="toggle-link" onclick="toggleSection('gate4')">Show Gate: Submission Decision</span>
+        <div id="gate4" class="gate"><h3>Gate: Submission Decision - Proceed to Post-Submission?</h3>
+            <p>Final approval to submit the proposal and transition to post-submittal activities.</p>
+            <ul><li>Criteria: Proposal compliance, quality, executive sign-off.</li><li>Actions: Incorporate final reviews; prepare submission package.</li><li>Decision Makers: Proposal manager, executives.</li><li>Outcome: Submit or hold for issues.</li></ul>
+        </div>
+    </div>
+
+    <details class="phase5">
+        <summary>5. Post-Submission</summary>
+        <p>Activities after proposal submission, including negotiation and lessons learned.</p>
+        <div class="sub-details">
+            <details><summary>White Hat Review</summary><p>Debrief on the process and record lessons learned.</p><ul><li>Identify what worked and what didn’t.</li><li>Improve processes for future pursuits.</li><li>May lead to new content or better positioning.</li></ul></details>
+        </div>
+        <ul><li>Prepare for negotiations and orals.</li><li>Handle contract award and transition to delivery.</li><li>Conduct opportunity growth activities.</li></ul>
+    </details>
+
+    <p>Note: Designate a proposal/capture manager throughout to oversee progress. Phases use dropdowns, gates use toggle links. Phases have distinct colors, gates are light green.</p>
+
+    <script>
+        function toggleSection(id) {
+            const element = document.getElementById(id);
+            const link = event.target;
+            if (element.style.display === 'block') {
+                element.style.display = 'none';
+                link.textContent = link.textContent.replace('Hide', 'Show');
+            } else {
+                element.style.display = 'block';
+                link.textContent = link.textContent.replace('Show', 'Hide');
+            }
+        }
+    </script>
+</body>
+</html>
